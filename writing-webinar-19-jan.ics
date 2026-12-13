@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Smart Student Schools//Learning Hour//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cambridge-b1-b2-writing-20270119@teacher-reading-room.saftyco.chatgpt
+ .site
+DTSTAMP:20261213T132400Z
+DTSTART:20270119T100000Z
+DURATION:PT1H
+SUMMARY:Cambridge English B1/B2 writing webinar
+DESCRIPTION:Optional Learning Hour calendar block. Register separately th
+ rough Cambridge English.
+URL:https://www.cambridgeenglish.org/educators-organisations/resources-fo
+ r-teachers/webinars/helping-learners-succeed-in-writing-practical-strate
+ gies-for-b1-preliminary-and-b2-first/
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Cambridge writing webinar starts in 30 minutes
+END:VALARM
+END:VEVENT
+END:VCALENDAR
