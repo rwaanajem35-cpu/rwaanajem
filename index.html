@@ -38,12 +38,13 @@
   </div>
   <div class="studio-card evidence-strip"><div><h3>From learning to impact</h3><p>Write a short summary after completing each resource, then use your journal to document what you try.</p></div><ol><li><b>Explore</b><span>Find a precise idea in a source.</span></li><li><b>Plan</b><span>Adapt it to your class and set a measure.</span></li><li><b>Trial</b><span>Try it in a real lesson.</span></li><li><b>Review</b><span>Report what happened and adjust.</span></li></ol></div>
 </section>
-<section class="podcast-panel" id="podcasts" aria-labelledby="podcast-title"><div class="shell podcast-layout"><div><p class="eyebrow">LEARNING HOUR · PODCAST</p><h2 id="podcast-title">Podcast with Miss Rwaa Najem</h2><p>Short episodes for teachers and school leaders, each built around one idea to try in a real lesson.</p><p class="podcast-release">FIVE AUDIO EPISODES · AVAILABLE NOW</p><p class="podcast-note">Listen to five short audio episodes, or explore the separate reading edition below.</p><nav class="podcast-index" aria-label="Episode index"><ol>
+<section class="podcast-panel" id="podcasts" aria-labelledby="podcast-title"><div class="shell podcast-layout"><div><p class="eyebrow">LEARNING HOUR · PODCAST</p><h2 id="podcast-title">Podcast with Miss Rwaa Najem</h2><p>Short episodes for teachers and school leaders, each built around one idea to try in a real lesson.</p><p class="podcast-release">SIX AUDIO EPISODES · AVAILABLE NOW</p><p class="podcast-note">Listen to six short audio episodes, or explore the separate reading edition below.</p><nav class="podcast-index" aria-label="Episode index"><ol>
 <li><a href="#episode-01">The First Five Minutes</a></li>
 <li><a href="#episode-02">Three Moves for Calmer Transitions</a></li>
 <li><a href="#episode-03">Protect the Last Three Minutes</a></li>
 <li><a href="#episode-04">One Comment Students Can Actually Use</a></li>
 <li><a href="#episode-05">Give Quiet Students a Way In</a></li>
+<li><a href="#episode-06">Constructive Feedback That Builds Critical Thinking</a></li>
 </ol></nav></div><div class="podcast-entries">
 <article class="podcast-episode" id="episode-01" aria-labelledby="episode-01-title">
   <p class="eyebrow">EPISODE 01 · AUDIO</p>
@@ -94,6 +95,16 @@
   <p class="episode-fallback"><a class="episode-open" id="episode-05-open-audio" href="audio/learning-hour-episode-05.mp3" type="audio/mpeg" aria-label="Open or play Give Quiet Students a Way In directly as MP3">Open audio (MP3)</a><span>Use this link if the player above does not start.</span></p>
   <p><strong>Required summary:</strong> After listening, summarise the main idea in your own words. Note a timestamp, which way into the discussion you would offer, and what you would observe.</p>
   <button class="primary" type="button" id="podcast-episode-05-reflect">Write your required summary</button>
+</article>
+<article class="podcast-episode" id="episode-06" aria-labelledby="episode-06-title">
+ <p class="eyebrow">EPISODE 06 · CRITICAL THINKING</p>
+ <h3 id="episode-06-title">Constructive Feedback That Builds Critical Thinking</h3>
+ <p class="episode-meta">Prepared by Miss Rwaa Najem · 3 min 57 sec · English</p>
+ <p>Help students make a claim, check the evidence and revise their reasoning, without criticising the person.</p>
+ <audio class="episode-player" controls preload="metadata" aria-label="Play Constructive Feedback That Builds Critical Thinking"><source src="audio/learning-hour-episode-06.mp3" type="audio/mpeg"><a href="audio/learning-hour-episode-06.mp3">Open episode 06 audio</a></audio>
+ <p class="episode-fallback"><a class="episode-open" id="episode-06-open-audio" href="audio/learning-hour-episode-06.mp3" type="audio/mpeg" aria-label="Open or play Constructive Feedback That Builds Critical Thinking directly as MP3">Open audio (MP3)</a><span>Use this link if the player above does not start.</span></p>
+ <p><strong>Required summary:</strong> After listening, summarise the main idea in your own words. Note a timestamp, one feedback question you could use, and what you would look for in a revised answer.</p>
+ <button class="primary" type="button" id="podcast-episode-06-reflect">Write your required summary</button>
 </article>
 <article class="podcast-episode podcast-reading-edition"><p class="eyebrow">READING EDITION · AVAILABLE NOW</p><h3>Beyond Teaching: Becoming a Lifelong Learner</h3><p class="episode-meta">Rwaa Najem · Episode script · Learning Hour</p><p>How to transform professional reading into small, intentional experiments in the classroom.</p><details><summary>Read the episode script</summary>
 <div class="episode-transcript">
@@ -170,6 +181,7 @@ q('#podcast-episode-02-reflect').addEventListener('click',()=>selectSource('Clas
 q('#podcast-episode-03-reflect').addEventListener('click',()=>selectSource('Classroom Time Management: Protect the Last Three Minutes (Episode 03 audio)','Podcast'));
 q('#podcast-episode-04-reflect').addEventListener('click',()=>selectSource('One Comment Students Can Actually Use (Episode 04 audio)','Podcast'));
 q('#podcast-episode-05-reflect').addEventListener('click',()=>selectSource('Give Quiet Students a Way In (Episode 05 audio)','Podcast'));
+q('#podcast-episode-06-reflect').addEventListener('click',()=>selectSource('Constructive Feedback That Builds Critical Thinking (Episode 06 audio)','Podcast'));
 q('#webinar-reflect').addEventListener('click',()=>selectSource('Helping learners succeed in writing','Webinar / workshop'));
 const fields=[['teacher','Teacher'],['date','Learning date'],['source_type','Learning source'],['book','Title'],['page','Reference'],['context','Context'],['summary','Required resource summary and key insight'],['example','Personal teaching example'],['action','Planned or completed change'],['trial','Trial date'],['measure','Success criterion'],['evidence','Actual evidence'],['next','Next adjustment'],['feedback','Optional feedback']];
 function report(){
