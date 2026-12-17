@@ -38,7 +38,7 @@
   </div>
   <div class="studio-card evidence-strip"><div><h3>From learning to impact</h3><p>Write a short summary after completing each resource, then use your journal to document what you try.</p></div><ol><li><b>Explore</b><span>Find a precise idea in a source.</span></li><li><b>Plan</b><span>Adapt it to your class and set a measure.</span></li><li><b>Trial</b><span>Try it in a real lesson.</span></li><li><b>Review</b><span>Report what happened and adjust.</span></li></ol></div>
 </section>
-<section class="podcast-panel" id="podcasts" aria-labelledby="podcast-title"><div class="shell podcast-layout"><div><p class="eyebrow">LEARNING HOUR · PODCAST</p><h2 id="podcast-title">Podcast with Miss Rwaa Najem</h2><p>Short episodes for teachers and school leaders, each built around one idea to try in a real lesson.</p><p class="podcast-release">EPISODE 01 · AVAILABLE NOW</p><p class="podcast-note">Listen to the first audio episode, or explore the separate reading edition below.</p></div><div class="podcast-entries">
+<section class="podcast-panel" id="podcasts" aria-labelledby="podcast-title"><div class="shell podcast-layout"><div><p class="eyebrow">LEARNING HOUR · PODCAST</p><h2 id="podcast-title">Podcast with Miss Rwaa Najem</h2><p>Short episodes for teachers and school leaders, each built around one idea to try in a real lesson.</p><p class="podcast-release">THREE AUDIO EPISODES · AVAILABLE NOW</p><p class="podcast-note">Listen to three short audio episodes, or explore the separate reading edition below.</p></div><div class="podcast-entries">
 <article class="podcast-episode" id="episode-01" aria-labelledby="episode-01-title">
   <p class="eyebrow">EPISODE 01 · AUDIO</p>
   <h3 id="episode-01-title">The First Five Minutes</h3>
@@ -48,6 +48,26 @@
   <p class="episode-fallback"><a class="episode-open" id="episode-01-open-audio" href="audio/learning-hour-episode-01.mp3" type="audio/mpeg" aria-label="Open or play The First Five Minutes directly as MP3">Open audio (MP3)</a><span>Use this link if the player above does not start.</span></p>
   <p><strong>Required summary:</strong> After listening, summarise the main idea in your own words. Note a timestamp, one opening routine you would try and what you would look for.</p>
   <button class="primary" type="button" id="podcast-episode-01-reflect">Write your required summary</button>
+</article>
+<article class="podcast-episode" id="episode-02" aria-labelledby="episode-02-title">
+  <p class="eyebrow">EPISODE 02 · AUDIO</p>
+  <h3 id="episode-02-title">Classroom Management: Three Moves for Calmer Transitions</h3>
+  <p class="episode-meta">Prepared by Miss Rwaa Najem · 4 min 10 sec · English</p>
+  <p>Give directions before students move, use one attention cue, and practise a neutral reset when the transition slips.</p>
+  <audio class="episode-player" controls preload="metadata" aria-label="Play Classroom Management: Three Moves for Calmer Transitions"><source src="audio/learning-hour-episode-02.mp3" type="audio/mpeg"><a href="audio/learning-hour-episode-02.mp3">Open episode 02 audio</a></audio>
+  <p class="episode-fallback"><a class="episode-open" id="episode-02-open-audio" href="audio/learning-hour-episode-02.mp3" type="audio/mpeg" aria-label="Open or play Three Moves for Calmer Transitions directly as MP3">Open audio (MP3)</a><span>Use this link if the player above does not start.</span></p>
+  <p><strong>Required summary:</strong> After listening, summarise the main idea in your own words. Note a timestamp, one transition you want to improve, and which of the three moves you will try.</p>
+  <button class="primary" type="button" id="podcast-episode-02-reflect">Write your required summary</button>
+</article>
+<article class="podcast-episode" id="episode-03" aria-labelledby="episode-03-title">
+  <p class="eyebrow">EPISODE 03 · AUDIO</p>
+  <h3 id="episode-03-title">Classroom Time Management: Protect the Last Three Minutes</h3>
+  <p class="episode-meta">Prepared by Miss Rwaa Najem · 4 min 17 sec · English</p>
+  <p>Protect the last three minutes, give each phase a finish line, and decide what to drop without losing the learning goal.</p>
+  <audio class="episode-player" controls preload="metadata" aria-label="Play Classroom Time Management: Protect the Last Three Minutes"><source src="audio/learning-hour-episode-03.mp3" type="audio/mpeg"><a href="audio/learning-hour-episode-03.mp3">Open episode 03 audio</a></audio>
+  <p class="episode-fallback"><a class="episode-open" id="episode-03-open-audio" href="audio/learning-hour-episode-03.mp3" type="audio/mpeg" aria-label="Open or play Protect the Last Three Minutes directly as MP3">Open audio (MP3)</a><span>Use this link if the player above does not start.</span></p>
+  <p><strong>Required summary:</strong> After listening, summarise the main idea in your own words. Note a timestamp, one lesson phase you could shorten, and what you will ask learners to do in the final three minutes.</p>
+  <button class="primary" type="button" id="podcast-episode-03-reflect">Write your required summary</button>
 </article>
 <article class="podcast-episode"><p class="eyebrow">READING EDITION · AVAILABLE NOW</p><h3>Beyond Teaching: Becoming a Lifelong Learner</h3><p class="episode-meta">Rwaa Najem · Episode script · Learning Hour</p><p>How to transform professional reading into small, intentional experiments in the classroom.</p><details><summary>Read the episode script</summary>
 <div class="episode-transcript">
@@ -120,6 +140,8 @@ function selectSource(title,type){
 q('#results').addEventListener('click',e=>{const b=e.target.closest('.reflect-book-button');if(b)selectSource(b.dataset.title,'Book / handbook')});
 q('#podcast-reflect').addEventListener('click',()=>selectSource('Beyond Teaching: Becoming a Lifelong Learner (episode script)','Podcast'));
 q('#podcast-episode-01-reflect').addEventListener('click',()=>selectSource('The First Five Minutes (Episode 01 audio)','Podcast'));
+q('#podcast-episode-02-reflect').addEventListener('click',()=>selectSource('Classroom Management: Three Moves for Calmer Transitions (Episode 02 audio)','Podcast'));
+q('#podcast-episode-03-reflect').addEventListener('click',()=>selectSource('Classroom Time Management: Protect the Last Three Minutes (Episode 03 audio)','Podcast'));
 q('#webinar-reflect').addEventListener('click',()=>selectSource('Helping learners succeed in writing','Webinar / workshop'));
 const fields=[['teacher','Teacher'],['date','Learning date'],['source_type','Learning source'],['book','Title'],['page','Reference'],['context','Context'],['summary','Required resource summary and key insight'],['example','Personal teaching example'],['action','Planned or completed change'],['trial','Trial date'],['measure','Success criterion'],['evidence','Actual evidence'],['next','Next adjustment'],['feedback','Optional feedback']];
 function report(){
