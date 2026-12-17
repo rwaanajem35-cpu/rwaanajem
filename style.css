@@ -3,3 +3,14 @@
 .school-logo{width:42px;height:46px;object-fit:contain;flex:none;background:white;border-radius:6px}.brand span,.footer-credit>div{display:flex;flex-direction:column;line-height:1.28}.brand small,.footer-credit small{font-size:.82rem;color:var(--hint);font-weight:600;margin-top:3px}.footer-credit{display:flex;align-items:center;gap:.65rem}.footer-credit .school-logo{width:36px;height:38px}.bibliography{margin:8px 0 12px;background:#f8f5f2;border-radius:6px;padding:7px 9px;font-size:.9rem;line-height:1.36}.bibliography>div{display:grid;grid-template-columns:70px 1fr;gap:4px}.bibliography>div+div{margin-top:5px}.bibliography dt{font-weight:700;color:var(--hint)}.bibliography dd{margin:0;overflow-wrap:anywhere}@media(max-width:650px){.school-logo{width:34px;height:37px}.brand small{font-size:.73rem}.bibliography{font-size:.9rem}}
 
 .resource-actions{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin-top:auto;padding-top:.25rem}.open-pdf{background:var(--wine);color:white;text-decoration:none;font-size:.9rem;font-weight:690;padding:.38rem .62rem;border-radius:5px}.open-pdf:hover{background:#55251e}.source-page,.license{font-size:.84rem;color:var(--hint)}.license{margin:.15rem 0 .6rem}.bibliography dd a{overflow-wrap:anywhere}
+
+/* Reading catalogue: visible bibliographic details and section counts. */
+.catalogue-topic-heading{display:flex;align-items:baseline;justify-content:space-between;gap:.45rem 1rem;flex-wrap:wrap}
+.catalogue-topic-count{color:var(--hint);font-size:.84rem;font-weight:650;font-variant-numeric:tabular-nums}
+.resource h4{margin:0 0 .45rem;overflow-wrap:anywhere}
+.resource .bibliography{border:1px solid var(--line);margin:.15rem 0 .75rem;padding:.61rem .69rem}
+.resource .bibliography>div{grid-template-columns:6.4rem minmax(0,1fr);gap:.26rem .52rem}
+.resource .bibliography dt{font-size:.82rem}
+.resource .bibliography dd{font-weight:550}
+.resource .tags{margin-bottom:.28rem}
+@media(max-width:350px){.resource .bibliography>div{grid-template-columns:1fr;gap:.12rem}}
